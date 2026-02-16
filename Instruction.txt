@@ -1,0 +1,34 @@
+objective : 
+
+Reusability
+Maintainability
+Readability
+
+Hybrid Driven
+
+Phase
+
+1) Undestanding Requirement
+ - Functional Req
+ - Swagger
+ 
+ 2) Choose Automation Tool - Rest Assured Library
+ 
+ 3) Design
+ 
+ 4) Development
+ 
+ 5) Execcution CI
+ 
+ ------------Pre Requistive
+ 
+ create maven project
+ update pom.xml
+ create folder structure
+ 
+ ----Design and Development
+ 
+ create routes --- contains urls
+ 
+ create endpoint.java that contains CRUD methods implementation
+ 
